@@ -1,0 +1,30 @@
+# Python 环境和缓存
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 本机配置、日志与导出数据
+.env
+.env.*
+!.env.example
+*.local.*
+*.log
+*.csv
+*.sql.gz
+*.bak
+*.dump
+
+# 打包输出与编辑器临时文件
+build/
+dist/
+/桌面版/
+*.exe
+.tmp*/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+~$*
